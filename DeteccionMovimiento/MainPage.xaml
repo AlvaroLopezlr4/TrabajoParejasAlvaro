@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DeteccionMovimiento.MainPage"
+             Title="Deteccion de Movimiento">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20,0"
+            Spacing="15">
+            
+            <Label Text="Detección de movimiento"
+                FontSize="24"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+            <Label Text="Agita o mueve el dispositivo"
+                   FontSize="12"
+                   TextColor="Gray"
+                   HorizontalOptions="Center"/>
+            <BoxView x:Name="CirculoEstado"
+                     Color="Yellow"
+                     WidthRequest="120"
+                     HeightRequest="120"
+                     CornerRadius="60" 
+                     HorizontalOptions="Center"/>
+            <Label x:Name="LblEstado"
+                   Text="Detección parada"
+                   FontSize="18"
+                   HorizontalOptions="Center"/>
+            <Border Stroke="LightGray" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Datos del Acelerómetro: " FontAttributes="Bold" />
+                    <Label x:Name="LblX" Text="X: 0,00" />
+                    <Label x:Name="LblY" Text="Y: 0,00" />
+                    <Label x:Name="LblZ" Text="Z: 0,00" />
+                    <Label x:Name="LblMagintud" Text="Magnitud: 0,00" FontAttributes="Bold"/>
+                </VerticalStackLayout>
+            </Border>
+            <Button x:Name="BtnDeteccion"
+                    Text="Iniciar Detección"
+                    BackgroundColor="Green"
+                    TextColor="White"
+                    Clicked="OnBotonDeteccionClicked"/>
+            
+            <Label x:Name="LblAgitaciones"
+                   Text="Agitaciones detectadas: 0"
+                   FontSize="16"
+                   HorizontalOptions="Center"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

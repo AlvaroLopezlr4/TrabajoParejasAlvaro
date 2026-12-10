@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="DeteccionMovimiento" mvid="86458b06ce6b47a68a98deb7ec21cdcc">
+  <java-to-managed>
+    <entry java-name="crc64b917b3aa47683a2c/MainActivity" managed-name="DeteccionMovimiento.MainActivity, DeteccionMovimiento" managed-type-token-id="33554442" />
+    <entry java-name="crc64b917b3aa47683a2c/MainApplication" managed-name="DeteccionMovimiento.MainApplication, DeteccionMovimiento" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64b917b3aa47683a2c/MainActivity" managed-name="DeteccionMovimiento.MainActivity, DeteccionMovimiento" managed-type-token-id="33554442" />
+    <entry java-name="crc64b917b3aa47683a2c/MainApplication" managed-name="DeteccionMovimiento.MainApplication, DeteccionMovimiento" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>
