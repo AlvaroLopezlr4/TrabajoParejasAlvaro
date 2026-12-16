@@ -1,7 +1,7 @@
 # **Detección de movimiento con el acelerómetro en .NET MAUI**
 
 Desarrollo de interfaces · Unidad 2 · Interfaz Natural de Usuario
-
+![alt text](image.jpeg)
 Autor: Álvaro López Repullo
 
 ## **1\. ¿Qué es una interfaz natural de usuario (NUI)?**
@@ -37,6 +37,10 @@ Se usa la API de sensores de .NET MAUI, en el espacio de nombres Microsoft.Maui.
 | Accelerometer.Default.ReadingChanged | Evento que se lanza cada vez que hay una lectura nueva |
 
 Los valores se miden en unidades "g" (gravedad). Con el móvil quieto sobre una mesa, la magnitud ronda **1,0** por efecto de la gravedad.
+
+### **Permisos y dónde se declaran**
+
+El acelerómetro es un sensor de movimiento básico que **no requiere permisos en tiempo de ejecución** en Android ni iOS. En `Platforms/Android/AndroidManifest.xml` solo figuran `INTERNET` y `ACCESS_NETWORK_STATE` (incluidos por defecto en la plantilla de .NET MAUI), y en el código se comprueba `Accelerometer.Default.IsSupported` antes de iniciar la lectura.
 
 ## **4\. Elementos de la interfaz en XAML**
 
